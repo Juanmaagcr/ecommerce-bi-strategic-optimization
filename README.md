@@ -150,6 +150,10 @@ A través del notebook `notebooks/02_analisis_descriptivo_estadistico.ipynb` se 
 ---
 
 ##  7. Dashboard Ejecutivo y Decisiones Estratégicas
+<img width="1348" height="757" alt="Captura de pantalla 2026-07-08 191733" src="https://github.com/user-attachments/assets/06c26511-234c-4cbf-9e27-1e3650e4b483" />
+
+
+
 
 El Dashboard interactivo de Power BI se construyó con un enfoque de alto impacto corporativo, estructurado en tres bloques de control accionable:
 
